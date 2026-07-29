@@ -94,11 +94,7 @@
     }
 
 
-    // =========================================================
-    // MODAL EDIT 
-    // =========================================================
     function bukaModalEdit(id, name, category, price, stock) {
-        // Konversi harga dari database ke format tampilan Rp
         let hargaFormat = 'Rp ' + formatRibuan(Math.round(price));
 
         Swal.fire({
@@ -160,10 +156,6 @@
             }
         });
     }
-
-
-
-
 
 </script>
 
