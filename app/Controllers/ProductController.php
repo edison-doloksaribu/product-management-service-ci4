@@ -31,7 +31,7 @@ class ProductController extends BaseController
         timer()->stop('search_perf');
         $executionTime = timer()->getElapsedTime('search_perf') * 1000;
         
-        // Baris ini untuk Logging aktivitas pencarian dan performa eksekusi
+        // Logging aktivitas pencarian dan performa eksekusi
         log_message('info', "Product List/Search Accessed. Keyword: '{$keyword}' | Speed: " . round($executionTime, 2) . "ms");
 
         return view('dashboard/index.php', [
@@ -80,7 +80,7 @@ class ProductController extends BaseController
             $data = [
                 'name'     => $this->request->getPost('name'),
                 'category' => $this->request->getPost('category'),
-                'price'    => $this->request->getPost('price'), // Pastikan sudah berupa angka murni
+                'price'    => $this->request->getPost('price'), 
                 'stock'    => $this->request->getPost('stock'),
             ];
 
