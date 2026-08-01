@@ -246,7 +246,7 @@ Salin file environment
 cp env .env
 ```
 
-Konfigurasikan database pada file `.env`.
+Konfigurasikan database pada file `.env`. (Salin env.example menjadi .env kemudian sesuaikan konfigurasi database.)
 
 Import database MySQL.
 
