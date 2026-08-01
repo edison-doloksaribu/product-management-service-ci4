@@ -250,7 +250,7 @@ Konfigurasikan database pada file `.env`. (Salin env.example menjadi .env kemudi
 
 Buat database MySQL.
 
--------DATABASE -------
+-------Tabel DATABASE -------
 CREATE TABLE products (
 id INT AUTO_INCREMENT PRIMARY KEY,
 name VARCHAR(150) NOT NULL,
