@@ -29,7 +29,7 @@ class PerformanceFilter implements FilterInterface
 
         $logMessage = "[MONITORING] HTTP {$method} /{$uri} | Status: {$status} | Waktu Respons: {$duration}ms";
 
-        // 1. Tulis otomatis ke berkas log bawaan CI4
+        // 1. Tulis otomatis ke berkas log
         log_message('info', $logMessage);
 
         // 2. ALERT CRITICAL: Pemicu notifikasi jika performa lambat melebihi batas 300ms

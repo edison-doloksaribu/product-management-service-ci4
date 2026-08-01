@@ -26,22 +26,22 @@
                 
                 <div class="form-group w-name">
                     <label for="name">Nama Produk</label>
-                    <input type="text" name="name" class="input-control" placeholder="Contoh: Kopi Susu Gula Aren" value="<?= old('name') ?>" required>
+                    <input type="text" name="name" class="input-control" placeholder="Contoh: Kopi Susu Gula Aren" value="<?= old('name') ?>">
                 </div>
                 
                 <div class="form-group w-category">
                     <label for="category">Kategori</label>
-                    <input type="text" name="category" class="input-control" placeholder="Minuman / Makanan" value="<?= old('category') ?>" required>
+                    <input type="text" name="category" class="input-control" placeholder="Minuman / Makanan" value="<?= old('category') ?>">
                 </div>
                 
                 <div class="form-group w-price">
                     <label for="inputHarga">Harga</label>
-                    <input type="text" name="price" id="inputHarga" class="input-control" placeholder="Rp 0" onkeyup="formatRupiah(this)" required>
+                    <input type="text" name="price" id="inputHarga" class="input-control" placeholder="Rp 0" onkeyup="formatRupiah(this)">
                 </div>
                 
                 <div class="form-group w-stock">
                     <label for="stock">Stok</label>
-                    <input type="number" name="stock" class="input-control" placeholder="0" min="0" value="<?= old('stock') ?>" required>
+                    <input type="number" name="stock" class="input-control" placeholder="0" min="0" value="<?= old('stock') ?>">
                 </div>
                 
                 <div class="form-group w-file">

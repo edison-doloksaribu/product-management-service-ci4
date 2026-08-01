@@ -1,6 +1,5 @@
 <!-- Pustaka SweetAlert2 via CDN -->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js"></script>
-
+<script src="<?= base_url('assets/dist/js/sweetalert2.all.min.js') ?>"></script>
 <script>
     function formatRupiah(element) {
         let angkaMurni = element.value.replace(/[^0-9]/g, '');

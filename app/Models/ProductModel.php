@@ -26,7 +26,13 @@ class ProductModel extends Model
             'min_length' => 'Nama produk minimal 3 karakter.'
         ],
         'price' => [
-            'greater_than' => 'Harga harus lebih besar dari 0.'
+            'required' => 'Harga wajib diisi.'
+        ],
+        'stock' => [
+            'required' => 'Stok Produk wajib diisi.'
+        ],
+        'category' => [
+            'required' => 'Kategori wajib diisi.'
         ],
         'image' => [
             'max_size' => 'Ukuran gambar maksimal adalah 2MB.',
