@@ -248,7 +248,20 @@ cp env .env
 
 Konfigurasikan database pada file `.env`. (Salin env.example menjadi .env kemudian sesuaikan konfigurasi database.)
 
-Import database MySQL.
+Buat database MySQL.
+
+-------DATABASE -------
+CREATE TABLE products (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(150) NOT NULL,
+price DECIMAL(10,2) NOT NULL,
+stock INT NOT NULL,
+category VARCHAR(100) NOT NULL,
+image VARCHAR(255) DEFAULT NULL,
+created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+----------------------
 
 Jalankan aplikasi
 
